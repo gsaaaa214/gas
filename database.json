@@ -1,0 +1,34 @@
+[
+  {
+    "_id": "admin_001",
+    "username": "Admin",
+    "password": "$2b$10$YoigTLCu6s8EiKLMY3VHEefjuRsjJJnMrvQGwI3.c5vMYgRhKiYRK",
+    "isAdmin": true,
+    "balance": 100000,
+    "investedAmount": 0,
+    "activePackage": "ELITE",
+    "simulation": {
+      "isActive": true,
+      "tradingPair": "ALL",
+      "profitSpeed": "fast",
+      "dailyProfitTarget": 500
+    },
+    "createdAt": "2026-01-16T23:31:27.735Z"
+  },
+  {
+    "_id": "user_001",
+    "username": "Client",
+    "password": "$2b$10$XMpgD1soPoR7gbt54/sq5.0zWQ1SMOOJnLCu3Ao2kY1bmEa9wvffO",
+    "isAdmin": false,
+    "balance": 50,
+    "investedAmount": 0,
+    "activePackage": "STARTER",
+    "simulation": {
+      "isActive": true,
+      "tradingPair": "AAPL",
+      "profitSpeed": "normal",
+      "dailyProfitTarget": 2.5
+    },
+    "createdAt": "2026-01-16T23:44:56.372Z"
+  }
+]
